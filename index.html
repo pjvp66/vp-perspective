@@ -47,6 +47,15 @@
     .foot { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
     @media(max-width:720px) { .nav { flex-direction:column; justify-content:center; padding:14px 0; gap:8px; } nav { gap:16px; justify-content:center; } .hero { padding:14px 0 42px; } .hero-logo { height:clamp(150px,38vw,240px); } section { padding:52px 0; } .cards { grid-template-columns:1fr; } .feature { flex-direction:column; align-items:stretch; } .placeholder { min-width:0; } }
     @media(prefers-reduced-motion:reduce) { html {scroll-behavior:auto;} }
+    .video-section { scroll-margin-top:110px; }
+    .video-section [id] { scroll-margin-top:120px; }
+    .video-card { padding:0; overflow:hidden; }
+    .video-placeholder { aspect-ratio:16/9; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:var(--muted); background:radial-gradient(ellipse at center,#16375a,#091524 75%); border-bottom:1px solid var(--line); }
+    .play-symbol { display:grid; place-items:center; width:58px; height:58px; border:1px solid #4277a8; border-radius:50%; color:var(--blue); font-size:24px; padding-left:4px; }
+    .video-details { padding:18px 20px 22px; }
+    .video-details h3 { margin:0 0 6px; }
+    .video-actions { margin-top:32px; }
+    .video-card iframe { display:block; width:100%; aspect-ratio:16/9; border:0; }
   </style>
 </head>
 <body>
@@ -72,43 +81,26 @@
         </div>
       </div>
     </div>
-    <section id="about">
+    <section id="episodes" class="video-section">
       <div class="wrap">
-        <span class="eyebrow">Our Purpose</span>
-        <h2>Look beyond the obvious.</h2>
-        <p class="lead">Life is filled with questions, choices, and opportunities. The VP Perspective explores the ideas that shape how we think, the decisions we make, and the possibilities we may have overlooked. The goal is simple: encourage curiosity, challenge assumptions, and help people see familiar situations in a new light.</p>
-      </div>
-    </section>
-    <section class="section-alt" id="topics">
-      <div class="wrap">
-        <span class="eyebrow">What We Explore</span>
-        <h2>Conversations that make you think.</h2>
-        <div class="cards">
-          <article class="card"><div class="number">01 / MINDSET</div><h3>Life &amp; Decisions</h3><p>Explore everyday choices, personal growth, and the questions that lead to fresh insight.</p></article>
-          <article class="card"><div class="number">02 / PERSPECTIVE</div><h3>Ideas &amp; Possibilities</h3><p>Discover different ways to look at opportunities, challenges, and the world around us.</p></article>
-          <article class="card"><div class="number">03 / DISCOVERY</div><h3>People &amp; Perspectives</h3><p>Consider viewpoints and experiences that spark curiosity and meaningful conversation.</p></article>
-        </div>
-      </div>
-    </section>
-    <section id="episodes">
-      <div class="wrap">
-        <span class="eyebrow">Featured Content</span>
+        <span class="eyebrow" id="about">VP Perspective Videos</span>
         <h2>New perspectives start here.</h2>
-        <div class="feature">
-          <div>
-            <h3>Featured Video or Podcast</h3>
-            <p>This area is ready for your first YouTube video, podcast episode, or introductory message. We can add the video player and channel links once you're ready.</p>
-          </div>
-          <div class="placeholder" aria-label="Placeholder for future featured video">Your featured video<br>will appear here</div>
+        <p class="lead" id="topics">Explore thought-provoking ideas, meaningful stories, and fresh perspectives.</p>
+        <div class="cards video-grid">
+          <article class="card video-card">
+            <iframe src="https://www.youtube-nocookie.com/embed/qLrhFRmQbC8?start=4" title="VP Perspective video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="video-details"><h3>Video 1</h3><p><a href="https://www.youtube.com/watch?v=qLrhFRmQbC8&amp;t=4s" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p></div>
+          </article>
+          <article class="card video-card">
+            <iframe src="https://www.youtube-nocookie.com/embed/fQHypJK6ySE?start=1" title="VP Perspective video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <div class="video-details"><h3>Video 2</h3><p><a href="https://www.youtube.com/watch?v=fQHypJK6ySE&amp;t=1s" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p></div>
+          </article>
+          <article class="card video-card">
+            <div class="video-placeholder" role="img" aria-label="Video 3 placeholder, coming soon"><span aria-hidden="true" class="play-symbol">▶</span><span>Coming soon</span></div>
+            <div class="video-details"><h3>Video 3</h3><p>YouTube video coming soon.</p></div>
+          </article>
         </div>
-      </div>
-    </section>
-    <section class="section-alt center">
-      <div class="wrap">
-        <span class="eyebrow">Stay Curious</span>
-        <h2>One world. Many possibilities.</h2>
-        <p class="lead">Sometimes, all it takes is one question or a different point of view to discover something extraordinary.</p>
-        <a class="btn btn-primary" href="#home">Back to Top</a>
+        <div class="actions video-actions"><a class="btn btn-primary" href="https://www.youtube.com/@VPPerspective" target="_blank" rel="noopener noreferrer">Visit Our YouTube Channel</a></div>
       </div>
     </section>
   </main>
