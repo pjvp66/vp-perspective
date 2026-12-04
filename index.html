@@ -56,6 +56,10 @@
     .video-details h3 { margin:0 0 6px; }
     .video-actions { margin-top:32px; }
     .video-card iframe { display:block; width:100%; aspect-ratio:16/9; border:0; }
+    .hero h1 { max-width:none; font-size:clamp(1.05rem,3.35vw,2.35rem); white-space:nowrap; }
+    .hero .hero-subtitle { max-width:none; margin:0 auto; text-align:center; font-size:clamp(.95rem,1.8vw,1.08rem); }
+    .hero-subtitle span { display:block; }
+    @media(max-width:720px) { .hero h1 { font-size:clamp(.65rem,3.05vw,1.5rem); } .hero .hero-subtitle { font-size:clamp(.65rem,2.35vw,1rem); } }
   </style>
 </head>
 <body>
@@ -74,11 +78,7 @@
       <div class="wrap">
         <img class="hero-logo" src="vp-perspective-header-banner.png" alt="The VP Perspective logo with microphone and the tagline One World. Many Possibilities. A Different Perspective.">
         <h1>What if one new perspective could change everything?</h1>
-        <p>Thought-provoking conversations, fresh ideas, and meaningful questions that open the door to new possibilities.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#episodes">Explore Episodes</a>
-          <a class="btn" href="#about">Our Purpose</a>
-        </div>
+        <p class="hero-subtitle"><span>Thought-provoking conversations, fresh ideas, and meaningful questions</span><span>that open the door to new possibilities.</span></p>
       </div>
     </div>
     <section id="episodes" class="video-section">
